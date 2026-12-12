@@ -1,29 +1,66 @@
 <mxfile host="app.diagrams.net" modified="2026-12-13T00:00:00.000Z" agent="Draw.io" version="24.7.0" type="device">
   <diagram id="monolithic-architecture" name="Monolithic Architecture">
-    <mxGraphModel dx="1000" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="960" pageHeight="620" math="0" shadow="0">
+    <mxGraphModel dx="1060" dy="660" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1060" pageHeight="620" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="title" value="Monolithic Architecture — Online Food Ordering System" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=22;fontStyle=1;fontColor=#0F172A;" vertex="1" parent="1">
-          <mxGeometry x="40" y="25" width="700" height="40" as="geometry" />
+        <mxCell id="title" value="Monolithic Architecture — Online Food Ordering System" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=24;fontStyle=1;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="40" y="24" width="780" height="36" as="geometry" />
         </mxCell>
-        <mxCell id="client" value="Customer / Browser" style="rounded=1;whiteSpace=wrap;html=1;arcSize=18;fillColor=#EBF3FE;strokeColor=#2563EB;strokeWidth=2;fontSize=16;fontStyle=1;fontColor=#0F172A;" vertex="1" parent="1">
-          <mxGeometry x="280" y="100" width="320" height="65" as="geometry" />
+        <mxCell id="accent" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0891B2;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="40" y="68" width="90" height="5" as="geometry" />
         </mxCell>
-        <mxCell id="app" value="&lt;b&gt;FOOD ORDERING APPLICATION&lt;/b&gt;&lt;br&gt;&lt;br&gt;User  •  Restaurant  •  Menu  •  Cart&lt;br&gt;Order  •  Payment  •  Delivery" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#E6FAF8;strokeColor=#0891B2;strokeWidth=2.5;fontSize=17;fontColor=#0F172A;" vertex="1" parent="1">
-          <mxGeometry x="150" y="220" width="580" height="190" as="geometry" />
+
+        <mxCell id="client" value="&lt;b style=&quot;font-size:16px&quot;&gt;Customer / Browser&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=18;fillColor=#EBF3FE;strokeColor=#2563EB;strokeWidth=2;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="260" y="102" width="340" height="62" as="geometry" />
         </mxCell>
-        <mxCell id="db" value="Shared Database" style="rounded=1;whiteSpace=wrap;html=1;arcSize=18;fillColor=#ECFDF5;strokeColor=#16A34A;strokeWidth=2;fontSize=16;fontStyle=1;fontColor=#0F172A;" vertex="1" parent="1">
-          <mxGeometry x="280" y="470" width="320" height="65" as="geometry" />
+
+        <mxCell id="app" value="" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#E6FAF8;strokeColor=#0891B2;strokeWidth=2.5;" vertex="1" parent="1">
+          <mxGeometry x="80" y="218" width="700" height="236" as="geometry" />
         </mxCell>
+        <mxCell id="app_title" value="&lt;b style=&quot;font-size:17px;color:#0F172A&quot;&gt;FOOD ORDERING APPLICATION&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="130" y="232" width="600" height="32" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_user" value="&lt;b style=&quot;font-size:14px&quot;&gt;User&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#475569&quot;&gt;Accounts &amp;amp; Login&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#0891B2;strokeWidth=1.5;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="114" y="278" width="144" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="m_rest" value="&lt;b style=&quot;font-size:14px&quot;&gt;Restaurant&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#475569&quot;&gt;Listing &amp;amp; Details&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#0891B2;strokeWidth=1.5;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="276" y="278" width="144" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="m_menu" value="&lt;b style=&quot;font-size:14px&quot;&gt;Menu&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#475569&quot;&gt;Items &amp;amp; Prices&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#0891B2;strokeWidth=1.5;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="438" y="278" width="144" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="m_cart" value="&lt;b style=&quot;font-size:14px&quot;&gt;Cart&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#475569&quot;&gt;Shopping Cart&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#0891B2;strokeWidth=1.5;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="600" y="278" width="144" height="68" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_order" value="&lt;b style=&quot;font-size:14px&quot;&gt;Order&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#475569&quot;&gt;Placement &amp;amp; Tracking&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#0891B2;strokeWidth=1.5;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="166" y="366" width="166" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="m_pay" value="&lt;b style=&quot;font-size:14px&quot;&gt;Payment&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#475569&quot;&gt;Online Transactions&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#0891B2;strokeWidth=1.5;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="348" y="366" width="166" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="m_deliv" value="&lt;b style=&quot;font-size:14px&quot;&gt;Delivery&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#475569&quot;&gt;Assignment &amp;amp; Status&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#0891B2;strokeWidth=1.5;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="530" y="366" width="166" height="68" as="geometry" />
+        </mxCell>
+
+        <mxCell id="db" value="&lt;b style=&quot;font-size:16px&quot;&gt;Shared Database&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#475569&quot;&gt;Users • Restaurants • Menus • Carts • Orders • Payments • Deliveries&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=18;fillColor=#ECFDF5;strokeColor=#16A34A;strokeWidth=2;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="180" y="510" width="500" height="72" as="geometry" />
+        </mxCell>
+
         <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;endFill=1;strokeColor=#0891B2;strokeWidth=2.5;" edge="1" parent="1" source="client" target="app">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;endFill=1;strokeColor=#0891B2;strokeWidth=2.5;" edge="1" parent="1" source="app" target="db">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="note" value="&lt;b&gt;Deployment Unit&lt;/b&gt;&lt;br&gt;One integrated application, packaged and deployed as a single unit." style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=1.5;align=left;verticalAlign=middle;spacingLeft=16;spacingRight=14;fontSize=13;fontColor=#334155;" vertex="1" parent="1">
-          <mxGeometry x="760" y="250" width="180" height="130" as="geometry" />
+
+        <mxCell id="note" value="&lt;b style=&quot;font-size:15px;color:#0F172A&quot;&gt;Single Deployment Unit&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:13px;color:#334155&quot;&gt;One integrated application where all modules are packaged and deployed together as a single unit.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=1.5;align=left;verticalAlign=middle;spacingLeft=20;spacingRight=14;" vertex="1" parent="1">
+          <mxGeometry x="810" y="262" width="210" height="148" as="geometry" />
+        </mxCell>
+        <mxCell id="bar_note" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EA580C;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="810" y="262" width="7" height="148" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
